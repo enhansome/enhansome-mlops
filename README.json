@@ -21,7 +21,7 @@
                 "open_issues": 43,
                 "owner": "EthicalML",
                 "repo": "awesome-production-machine-learning",
-                "stars": 21129,
+                "stars": 21127,
                 "topics": [
                   "awesome",
                   "awesome-list",
@@ -178,7 +178,7 @@
             "open_issues": 4,
             "owner": "DataTalksClub",
             "repo": "mlops-zoomcamp",
-            "stars": 15608,
+            "stars": 15613,
             "topics": [
               "machine-learning",
               "mlops",
@@ -310,7 +310,7 @@
                 "open_issues": 9,
                 "owner": "SE-ML",
                 "repo": "awesome-seml",
-                "stars": 1377,
+                "stars": 1376,
                 "topics": [
                   "awesome",
                   "awesome-list",
@@ -609,8 +609,8 @@
                 "id": 161133770,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-26T03:17:35Z",
-                "open_issues": 403,
+                "last_commit": "2026-11-28T00:23:05Z",
+                "open_issues": 404,
                 "owner": "feast-dev",
                 "repo": "feast",
                 "stars": 7366,
@@ -645,7 +645,7 @@
                 "open_issues": 17,
                 "owner": "logicalclocks",
                 "repo": "hopsworks",
-                "stars": 1310,
+                "stars": 1309,
                 "topics": [
                   "aws",
                   "azure",
@@ -723,7 +723,7 @@
                 "open_issues": 33,
                 "owner": "pditommaso",
                 "repo": "awesome-pipeline",
-                "stars": 6636,
+                "stars": 6635,
                 "topics": [
                   "awesome-list",
                   "workflow"
@@ -823,7 +823,7 @@
                 "open_issues": 30,
                 "owner": "microsoft",
                 "repo": "ML-For-Beginners",
-                "stars": 92518,
+                "stars": 92515,
                 "topics": [
                   "data-science",
                   "education",
@@ -854,7 +854,7 @@
                 "language": null,
                 "license": "MIT",
                 "last_commit": "2026-11-27T07:24:12Z",
-                "open_issues": 2,
+                "open_issues": 1,
                 "owner": "academic",
                 "repo": "awesome-datascience",
                 "stars": 30379,
@@ -889,7 +889,7 @@
                 "open_issues": 34,
                 "owner": "jtoy",
                 "repo": "awesome-tensorflow",
-                "stars": 17534,
+                "stars": 17533,
                 "topics": []
               },
               "first_seen": "2026-08-28T23:31:30.920Z"
@@ -1100,7 +1100,7 @@
                 "open_issues": 189,
                 "owner": "trimstray",
                 "repo": "the-book-of-secret-knowledge",
-                "stars": 261885,
+                "stars": 262106,
                 "topics": [
                   "awesome",
                   "awesome-list",
@@ -1175,7 +1175,7 @@
                 "open_issues": 5,
                 "owner": "xLaszlo",
                 "repo": "datascience-fails",
-                "stars": 462,
+                "stars": 461,
                 "topics": []
               },
               "first_seen": "2026-08-28T23:31:30.920Z"
@@ -1229,7 +1229,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-27T22:38:50.864Z",
+    "last_updated": "2026-11-28T21:40:40.471Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of references for MLOps ",
